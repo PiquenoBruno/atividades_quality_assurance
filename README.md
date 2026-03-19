@@ -1,1 +1,1 @@
-# atividades_quality_assurance
+# atividades de Quality Assurance 
